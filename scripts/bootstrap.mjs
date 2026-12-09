@@ -11,8 +11,8 @@ const CUSTOM_CLAIMS_NAMESPACE = "https://example.com"
 
 // checks
 
-if (process.version.replace("v", "").split(".")[0] < 20) {
-  console.error("Node.js version 20 or later is required to run this script.")
+if (Number(process.versions.node.split(".")[0]) < 24) {
+  console.error("Node.js version 24 or later is required to run this script.")
   process.exit(1)
 }
 
