@@ -49,7 +49,7 @@ Use this to bootstrap a SaaS application with the following commonly needed capa
 
 ### Prerequisites
 
-1. Node.js v20 or later is required to run the bootstrapping process. We recommend using [`nvm`](https://github.com/nvm-sh/nvm) to manage node versions in your development environment. Click these links to [learn how to install nvm](https://github.com/nvm-sh/nvm?tab=readme-ov-file#install--update-script) or [how to use nvm](https://github.com/nvm-sh/nvm?tab=readme-ov-file#usage) to make sure you're using Node 20+ in your development environment.
+1. Node.js v24.22.1 or later is required to run the bootstrapping process. We recommend using [`nvm`](https://github.com/nvm-sh/nvm) to manage node versions in your development environment. Click these links to [learn how to install nvm](https://github.com/nvm-sh/nvm?tab=readme-ov-file#install--update-script) or [how to use nvm](https://github.com/nvm-sh/nvm?tab=readme-ov-file#usage) to make sure you're using Node 24.22.1+ in your development environment.
 2. You must have [`npm`](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) or a comparable package manager installed in your development environment. These instructions assume that you're using `npm`, which is automatically included as part of the Node.js installation from prerequisite 1.
 3. Create a new Auth0 tenant. **This is important!** Using a new Auth0 tenant for this sample application ensures you don't encounter any conflicts due to existing configuration in an existing tenant.
    
@@ -76,7 +76,7 @@ Use this to bootstrap a SaaS application with the following commonly needed capa
    ```shell
    node -v
    ```
-   This should return a version number higher than v20. If you have an earlier version installed, return to the prerequisites and follow step 1. 
+   This should return a version number of v24.22.1 or higher. If you have an earlier version installed, return to the prerequisites and follow step 1. 
    
    Otherwise, continue:
 
